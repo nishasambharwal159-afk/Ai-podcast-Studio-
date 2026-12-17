@@ -1,0 +1,6 @@
+{
+  "name": "AI Podcast Studio",
+  "description": "Convert PDF documents and text into natural two-host AI podcasts in Hindi, English, and Hinglish with downloadable MP3 audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
